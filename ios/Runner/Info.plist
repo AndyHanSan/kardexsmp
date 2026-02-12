@@ -81,5 +81,20 @@
 	<string>La aplicación necesita acceso a la carpeta de Documentos para guardar reportes descargados</string>
 	<key>NSDownloadsFolderUsageDescription</key>
 	<string>La aplicación necesita acceso a la carpeta de Descargas para guardar archivos CSV</string>
+    <key>NSAppTransportSecurity</key>
+    <dict>
+        <key>NSAllowsArbitraryLoads</key>
+        <true/>
+        <key>NSExceptionDomains</key>
+        <dict>
+            <key>192.168.3.37</key>
+            <dict>
+                <key>NSExceptionAllowsInsecureHTTPLoads</key>
+                <true/>
+                <key>NSIncludesSubdomains</key>
+                <true/>
+            </dict>
+        </dict>
+    </dict>
 </dict>
 </plist>
