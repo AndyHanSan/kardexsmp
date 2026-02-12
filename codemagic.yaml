@@ -1,0 +1,22 @@
+workflows:
+  ios-release:
+    name: Kardex SMP iOS
+    environment:
+      flutter: stable
+      xcode: latest
+      vars:
+        BUNDLE_ID: "com.smp.kardexsmp"
+        APP_NAME: "Kardex SMP"
+    scripts:
+      - name: Limpiar y obtener dependencias
+        script: |
+          flutter clean
+          flutter pub get
+      - name: Compilar IPA
+        script: flutter build ipa --release --no-codesign
+    artifacts:
+      - build/ios/ipa/*.ipa
+    publishing:
+      email:
+        recipients:
+          - andyhansan@gmail.com
