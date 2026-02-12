@@ -1,0 +1,36 @@
+name: kardexsmp
+description: "Sistena de Inventario COACSMP."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.10.8
+
+dependencies:
+  flutter:
+    sdk: flutter
+  http: ^1.1.0
+  image_picker: ^1.0.4
+  path_provider: ^2.1.3
+  permission_handler: ^11.0.2  # Para manejar permisos en Android/iOS
+  open_filex: ^4.7.0  # Para abrir archivos
+  dio: ^5.3.2  # Para descargas más robustas
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  flutter_launcher_icons: ^0.13.1
+
+flutter:
+  uses-material-design: true
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/icono/favicon.png"  # Ruta a tu icono
+  adaptive_icon_background: "#FFFFFF"   # Color de fondo para Android
+
+flutter_localizations:
+  sdk: flutter
+intl: ^0.19.0
